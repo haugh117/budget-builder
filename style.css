@@ -1,0 +1,68 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(243, 255, 243);
+}
+
+nav {
+    background-color: rgb(97, 223, 97);
+    color: white;
+    text-align: center;
+    position: fixed;
+    top: 0;
+}
+
+nav .col {
+    border: 1px solid rgb(234, 255, 234);
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    margin: 22%;
+    margin-top: 80px;
+    text-align: justify;
+    border-radius: 5px;
+    border: solid 1px lightgray;
+    background-color: white;
+    padding: 10px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+input {
+    width: 70%;
+}
+
+#budgetList input {
+    width: 150px;
+}
+
+#new-budget-item {
+    height: 38px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    main {
+        margin: 50px;
+        margin-top: 80px;
+    }
+}
+
+@media (max-width: 576px) {
+    main {
+        margin: 10px;
+        margin-top: 80px;
+    }
+}

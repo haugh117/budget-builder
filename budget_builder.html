@@ -1,0 +1,67 @@
+<html lang="en">
+
+<head>
+    <title>Budget Builder</title>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN">
+    <link rel="stylesheet" href="style.css">
+    <script src="budget_builder.js" defer></script>
+</head>
+
+<body>
+    <nav class="container-fluid">
+        <div class="row">
+            <div class="col">
+                <a href="./index.html">Home</a>
+            </div>
+            <div class="col">
+                <a href="./budget_builder.html">Budget Builder</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container-fluid">
+            <h1>Budget Builder</h1>
+            <p>
+                Go ahead and try building a budget for yourself. Think about what
+                spending categories you would like to track. Common examples would
+                be groceries and utilities. Enter these type of essentials first so
+                that you can see what is left for savings and for "fun money."
+                Create the category, then enter how much of your income you will
+                set aside for it. Try to make a plan that accounts for 100% of
+                your income.
+            </p>
+
+            <div class="row">
+                <div class="col-sm">
+                    <label for="monthly-income">Monthly income:</label>
+                    <div class="input-group">
+                        <span class="input-group-text">$</span>
+                        <input id="monthly-income" type="number">
+                    </div>
+                </div>
+                <div class="col-sm">
+                    <label for="new-budget-item">Create category:</label>
+                    <div class="input-group">
+                        <input id="new-budget-item" type="text">
+                        <button id="add-budget-item">Create</button>
+                    </div>
+                    <div id="empty-category-error" class="text-danger hidden">
+                        Please name your category.
+                    </div>
+                </div>
+            </div>
+            <div id="budgetResult">
+                <!--Display status, e.g. over/under budget by x dollars-->
+            </div>
+            <div id="budgetList">
+                <!--Fields created should include the category name as a label
+                for an input field where user can enter monetary amounts.-->
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
